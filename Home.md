@@ -4,7 +4,7 @@ Before doing anything, see the getting started page:
 
 ### Use cases
 
-- Extracting files
+- [[Extracting Files|Extracting-files]]
 - Running a script
 
 ### Docs
