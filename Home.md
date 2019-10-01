@@ -1,1 +1,6 @@
-Welcome to the OMOD-Framework wiki!
+### Use cases
+
+- Extracting files
+- Running a script
+
+### Docs
